@@ -24,6 +24,7 @@ In review now, each with before and after measurements:
 - [TorchMetrics](https://github.com/Lightning-AI/torchmetrics/pull/3889): Kendall rank correlation, 8.3 s to 48 ms
 - [SHAP](https://github.com/shap/shap/pull/5521): model explanations with 100 features, 62.7 s to 1.4 s
 - [Fairlearn](https://github.com/fairlearn/fairlearn/pull/1923): fairness metrics on a million rows, 8.4 s to 0.86 s
+- [Rollup](https://github.com/rollup/rollup/pull/6864): bundling the whole AWS EC2 client, 9.1 s to 1.1 s
 - [node-postgres](https://github.com/brianc/node-postgres/pull/3921): 50,000 queued queries, 3.5 s to 1.0 s
 - [Astronomer Cosmos](https://github.com/astronomer/astronomer-cosmos/pull/3317): building an Airflow DAG from 2,000 dbt models, 4.0 s to 2.0 s
 
